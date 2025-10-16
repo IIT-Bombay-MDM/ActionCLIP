@@ -1,0 +1,100 @@
+id,label
+0,Walking alone
+1,Running fast
+2,Standing idle
+3,Talking in group
+4,Sitting on bench
+5,Carrying bag
+6,Taking pictures
+7,Using phone
+8,Looking around
+9,Shopping items
+10,Waiting for bus
+11,Crossing road
+12,Entering building
+13,Exiting building
+14,Riding bicycle
+15,Playing
+16,Hugging someone
+17,Arguing loudly  
+19,Grabbing someone
+20,Picking up item
+21,Dropping item
+22,Passing object
+23,Wearing hoodie
+24,Covering face
+25,Peeking into window
+26,Loitering around
+27,Looking nervous
+28,Following someone
+29,Avoiding cameras
+30,Carrying large bag
+31,Hiding hands
+32,Sudden movement
+33,Running away
+34,Looking back
+35,Changing clothes
+36,Hiding object
+37,Abandoning bag
+38,Tampering locks
+39,Climbing fence
+40,Jumping barrier
+41,Entering restricted area
+42,Forcing entry
+43,Trying car doors
+44,Checking wallets
+45,Faking injury
+46,Distracting someone
+47,Watching ATM users
+48,Approaching stranger
+49,Circling same area
+50,Holding weapon
+51,Hiding behind object
+52,Passing money
+53,Sudden aggression
+54,Pushing through crowd
+55,Looking inside cars
+56,Trying doors
+57,Spraying graffiti
+58,Vandalizing property
+59,Stealing bag
+60,Snatching phone
+61,Shoplifting items
+62,Pocketing object
+63,Breaking glass
+64,Forcing drawer open
+65,Holding sharp object
+66,Pointing weapon
+67,Brandishing knife
+68,Threatening someone
+69,Forcing person
+70,Shoving aggressively
+71,Kicking object
+72,Starting fire
+73,Throwing objects
+74,Damaging property
+75,Covering number plate
+76,Running after person
+77,Blocking exit
+78,Forcing ATM user
+79,Dragging person
+80,Demanding money
+81,Carrying heavy object
+82,Carrying suspicious package
+83,Hiding under clothes
+84,Lurking near entrance
+85,Checking security cameras
+86,Avoiding security guards
+87,Trespassing property
+88,Unauthorized entry
+89,Forcing access
+90,Suspicious hand movement
+91,Exchanging unknown items
+92,Covering security cameras
+93,Altering appearance
+94,Frequent phone calls
+95,Talking to unknown person
+96,Observing security patterns
+97,Tampering with ATM
+98,Rushing into building
+99,Ignoring checkpoints

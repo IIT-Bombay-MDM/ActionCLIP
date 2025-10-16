@@ -1,0 +1,5 @@
+/home/ganesh/mdm/om/ActionCLIP/frames/video_frames/99elfyHn6wo 155 164 
+/home/ganesh/mdm/om/ActionCLIP/frames/video_frames/ZQI1CmvpVBw 78 84
+/home/ganesh/mdm/om/ActionCLIP/frames/video_frames/11KCs9EekNo 5 164
+/home/ganesh/mdm/om/ActionCLIP/frames/video_frames/Akmi0vc_LBo 150 277
+/home/ganesh/mdm/om/ActionCLIP/frames/video_frames/utoq4gnDkS8 229 219

@@ -1,0 +1,67 @@
+pretrain: /home/om/ActionCLIP/exp/clip_k400/ViT-B/16/ucfcrime(12_frames)/20250409_052218/model_best.pt
+seed: 1024
+
+data:
+    dataset: /home/om/ActionCLIP/Dataset/Frames
+    modality: RGB
+    num_segments: 16
+    seg_length: 16
+    batch_size: 8  # Increased for faster embedding extraction
+    workers: 4
+    num_classes: 9
+    image_tmpl: 'frame_{:04d}.jpg'
+    train_list: '/home/om/ActionCLIP/lists/vijaydurg_train_list.txt'
+    val_list: '/home/om/ActionCLIP/lists/vijaydurg_val_list.txt'
+    label_list: 'lists/ucf_crime_labels(train).csv'
+    index_bias: 1
+    input_size: 224
+    randaug:
+        N: 0  # No augmentation for retrieval
+        M: 0
+    random_shift: False  # No random shift for consistent retrieval
+
+network:
+    arch: ViT-B/16
+    init: True
+    tsm: False
+    drop_out: 0.0
+    emb_dropout: 0.0
+    type: clip_k400
+    sim_header: "Transf"  # Transformer-based fusion
+    joint: False
+    fix_text: False
+
+solver:
+    type: cosine
+    epochs: 200
+    start_epoch: 0
+    epoch_offset: 0
+    optim: adamw
+    lr: 5.e-6
+    lr_warmup_step: 5
+    momentum: 0.9
+    weight_decay: 0.2
+    lr_decay_step: 15
+    lr_decay_factor: 0.1
+    clip_gradient: 20
+    loss_type: nll
+    evaluate: True  # Set to True for inference mode
+    ratio: 1
+    f_ratio: 10
+
+logging:
+    print_freq: 10
+    eval_freq: 1
+
+# Retrieval-specific settings
+retrieval:
+    # Default retrieval parameters
+    budget: 10  # Number of videos to retrieve
+    lambda_val: 0.8  # Graph Cut lambda (0-1): higher=more query relevance, lower=more diversity
+    modality: both  # Use 'video', 'text', or 'both' embeddings
+    extract_clips: True  # Whether to extract actual video clips
+    output_dir: ./retrieved_clips  # Output directory for results
+    
+    # Query examples for UCF-Crime dataset
+    example_queries:
+        - ""

@@ -1,0 +1,11 @@
+Numpy
+PyTorch >= 1.8
+torchvision
+RandAugment
+wandb
+tqdm
+yaml
+csv
+pprint
+dotmap
+pathlib
